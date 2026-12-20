@@ -1,0 +1,58 @@
+
+# ===================================
+# NODE.JS
+# ===================================
+**/node_modules/
+**/npm-debug.log*
+**/yarn-debug.log*
+**/pnpm-debug.log*
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build outputs
+**/dist/
+**/build/
+
+# ===================================
+# PYTHON
+# ===================================
+**/__pycache__/
+**/*.py[cod]
+**/.venv/
+**/venv/
+**/env/
+
+# Python testing
+**/.pytest_cache/
+**/.coverage
+**/htmlcov/
+
+# ===================================
+# LOGS
+# ===================================
+*.log
+logs/
+
+# ===================================
+# DATABASE LOCAL FILES
+# ===================================
+*.sqlite
+*.sqlite3
+*.db
+
+# ===================================
+# IDE AND OS
+# ===================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ===================================
+# TEMPORARY FILES
+# ===================================
+*.tmp
+*.temp
