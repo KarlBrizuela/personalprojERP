@@ -1,0 +1,189 @@
+
+/* ==============================
+   FORM COMPONENTS
+============================== */
+
+/* FORM GROUP */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+/* FORM LABEL */
+.form-label {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    color: var(--text-primary);
+}
+
+/* REQUIRED INDICATOR */
+.form-required {
+    color: var(--color-danger);
+    margin-left: 0.2rem;
+}
+
+/* BASE INPUT */
+.form-control {
+    width: 100%;
+    min-height: 2.75rem;
+    padding: 0.65rem 0.85rem;
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-sm);
+    color: var(--text-primary);
+
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+
+    outline: none;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+/* PLACEHOLDER */
+.form-control::placeholder {
+    color: var(--text-muted);
+}
+
+/* FOCUS */
+.form-control:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+/* TEXTAREA */
+textarea.form-control {
+    min-height: 7rem;
+    resize: vertical;
+}
+
+/* SELECT */
+select.form-control {
+    cursor: pointer;
+}
+
+/* FORM HELPER TEXT */
+.form-help {
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+}
+
+/* ERROR MESSAGE */
+.form-error {
+    font-size: var(--font-size-xs);
+    color: var(--color-danger);
+}
+
+/* SUCCESS MESSAGE */
+.form-success {
+    font-size: var(--font-size-xs);
+    color: var(--color-success);
+}
+
+/* INVALID INPUT */
+.form-control.is-invalid {
+    border-color: var(--color-danger);
+}
+
+.form-control.is-invalid:focus {
+    border-color: var(--color-danger);
+    box-shadow: 0 0 0 3px var(--color-danger-light);
+}
+
+/* VALID INPUT */
+.form-control.is-valid {
+    border-color: var(--color-success);
+}
+
+.form-control.is-valid:focus {
+    border-color: var(--color-success);
+    box-shadow: 0 0 0 3px var(--color-success-light);
+}
+
+/* DISABLED INPUT */
+.form-control:disabled {
+    background-color: var(--bg-secondary);
+    color: var(--text-muted);
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* CHECKBOX AND RADIO GROUP */
+.form-check-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* CHECKBOX AND RADIO ITEM */
+.form-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    font-size: var(--font-size-sm);
+    color: var(--text-primary);
+
+    cursor: pointer;
+}
+
+/* CHECKBOX AND RADIO INPUT */
+.form-check input {
+    width: 1rem;
+    height: 1rem;
+    accent-color: var(--color-primary);
+    cursor: pointer;
+}
+
+/* DISABLED CHECKBOX AND RADIO */
+.form-check input:disabled {
+    cursor: not-allowed;
+}
+
+/* FORM ROW */
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+/* FULL WIDTH FORM FIELD */
+.form-full {
+    grid-column: 1 / -1;
+}
+
+/* INPUT GROUP */
+.input-group {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+}
+
+.input-group .form-control {
+    min-width: 0;
+    border-radius: var(--radius-md) 0 0 var(--radius-md);
+}
+
+.input-group .btn {
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .form-check-group {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+}

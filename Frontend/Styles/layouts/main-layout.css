@@ -1,0 +1,146 @@
+
+/* ==============================
+   MAIN APPLICATION LAYOUT
+============================== */
+
+/* MAIN APP CONTAINER */
+.app-layout {
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    background-color: var(--bg-secondary);
+}
+
+/* MAIN CONTENT AREA */
+.main-content {
+    min-height: calc(100vh - var(--navbar-height));
+    min-height: calc(100dvh - var(--navbar-height));
+
+    margin-left: var(--sidebar-width);
+    padding: var(--container-padding);
+
+    transition: margin-left 0.3s ease;
+}
+
+/* CONTENT CONTAINER */
+.content-container {
+    width: 100%;
+    max-width: var(--container-width);
+
+    margin: 0 auto;
+}
+
+/* PAGE HEADER */
+.page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+    margin-bottom: 1.5rem;
+}
+
+/* PAGE TITLE AREA */
+.page-title-area {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.page-title {
+    margin: 0;
+
+    color: var(--text-primary);
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+}
+
+.page-description {
+    margin: 0;
+
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+/* PAGE ACTIONS */
+.page-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+/* PAGE CONTENT */
+.page-content {
+    width: 100%;
+}
+
+/* CONTENT GRID */
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+/* FULL WIDTH GRID ITEM */
+.content-grid-full {
+    grid-column: 1 / -1;
+}
+
+/* CONTENT SECTION */
+.content-section {
+    margin-bottom: 1.5rem;
+}
+
+/* CONTENT SECTION HEADER */
+.content-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+
+    margin-bottom: 1rem;
+}
+
+/* CONTENT SECTION TITLE */
+.content-section-title {
+    margin: 0;
+
+    color: var(--text-primary);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+}
+
+/* RESPONSIVE: TABLET */
+@media (max-width: 1024px) {
+    .main-content {
+        margin-left: 0;
+    }
+}
+
+/* RESPONSIVE: MOBILE */
+@media (max-width: 600px) {
+    .main-content {
+        padding: 1rem;
+    }
+
+    .page-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .page-title {
+        font-size: var(--font-size-xl);
+    }
+
+    .page-actions {
+        width: 100%;
+    }
+
+    .content-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+}

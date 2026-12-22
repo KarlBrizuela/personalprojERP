@@ -1,0 +1,129 @@
+
+/* ==============================
+   CSS RESET
+============================== */
+
+/* Universal Reset */
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ==============================
+   HTML & BODY
+============================== */
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+
+/* ==============================
+   MEDIA ELEMENTS
+============================== */
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+img,
+video {
+    height: auto;
+}
+
+
+/* ==============================
+   FORM ELEMENTS
+============================== */
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button,
+input,
+select,
+textarea {
+    color: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+
+/* ==============================
+   LINKS
+============================== */
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* ==============================
+   LISTS
+============================== */
+
+ul,
+ol {
+    list-style: none;
+}
+
+
+/* ==============================
+   TABLES
+============================== */
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+
+/* ==============================
+   BUTTON RESET
+============================== */
+
+button {
+    border: none;
+    background: none;
+}
+
+
+/* ==============================
+   ACCESSIBILITY
+============================== */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}

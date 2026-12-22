@@ -1,0 +1,149 @@
+
+/* ==============================
+   BUTTON COMPONENTS
+============================== */
+
+/* BASE BUTTON */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+
+    padding: 0.65rem 1.25rem;
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+/* PRIMARY BUTTON */
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--text-white);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-hover);
+}
+
+.btn-primary:active {
+    transform: scale(0.98);
+}
+
+/* SECONDARY BUTTON */
+.btn-secondary {
+    background-color: var(--bg-tertiary);
+    color: var(--text-primary);
+    border-color: var(--border-color);
+}
+
+.btn-secondary:hover {
+    background-color: var(--bg-secondary);
+}
+
+/* OUTLINE BUTTON */
+.btn-outline {
+    background-color: transparent;
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.btn-outline:hover {
+    background-color: var(--color-primary-light);
+}
+
+/* DANGER BUTTON */
+.btn-danger {
+    background-color: var(--color-danger);
+    color: var(--text-white);
+}
+
+.btn-danger:hover {
+    filter: brightness(0.9);
+}
+
+/* SUCCESS BUTTON */
+.btn-success {
+    background-color: var(--color-success);
+    color: var(--text-white);
+}
+
+.btn-success:hover {
+    filter: brightness(0.9);
+}
+
+/* BUTTON SIZES */
+.btn-sm {
+    padding: 0.4rem 0.85rem;
+    font-size: var(--font-size-xs);
+}
+
+.btn-lg {
+    padding: 0.85rem 1.6rem;
+    font-size: var(--font-size-base);
+}
+
+/* ICON BUTTON */
+.btn-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0;
+
+    border-radius: var(--radius-md);
+}
+
+/* FULL WIDTH BUTTON */
+.btn-block {
+    display: flex;
+    width: 100%;
+}
+
+/* DISABLED BUTTON */
+.btn:disabled,
+.btn[aria-disabled="true"] {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* FOCUS STATE */
+.btn:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .btn {
+        padding: 0.6rem 1rem;
+        font-size: var(--font-size-sm);
+    }
+
+    .btn-lg {
+        padding: 0.75rem 1.25rem;
+    }
+
+    .btn-block {
+        width: 100%;
+    }
+}

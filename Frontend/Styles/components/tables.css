@@ -1,0 +1,116 @@
+
+/* ==============================
+   TABLE COMPONENTS
+============================== */
+
+/* TABLE CONTAINER */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+}
+
+/* BASE TABLE */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: var(--font-size-sm);
+}
+
+/* TABLE HEADER */
+.table thead {
+    background-color: var(--bg-secondary);
+}
+
+.table th {
+    padding: 0.9rem 1rem;
+    color: var(--text-primary);
+    font-weight: var(--font-weight-semibold);
+    white-space: nowrap;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* TABLE BODY */
+.table td {
+    padding: 0.9rem 1rem;
+    color: var(--text-secondary);
+    border-bottom: 1px solid var(--border-color);
+    vertical-align: middle;
+}
+
+/* REMOVE LAST ROW BORDER */
+.table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* ROW HOVER */
+.table-hover tbody tr:hover {
+    background-color: var(--bg-secondary);
+}
+
+/* STRIPED TABLE */
+.table-striped tbody tr:nth-child(even) {
+    background-color: var(--bg-secondary);
+}
+
+/* COMPACT TABLE */
+.table-compact th,
+.table-compact td {
+    padding: 0.55rem 0.75rem;
+}
+
+/* TABLE ALIGNMENT */
+.table .text-center {
+    text-align: center;
+}
+
+.table .text-right {
+    text-align: right;
+}
+
+/* TABLE ACTIONS */
+.table-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    white-space: nowrap;
+}
+
+/* TABLE EMPTY STATE */
+.table-empty {
+    padding: 2.5rem 1rem;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+/* TABLE FOOTER */
+.table-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+    border-top: 1px solid var(--border-color);
+}
+
+/* RESPONSIVE TABLE */
+@media (max-width: 600px) {
+    .table-container {
+        border-radius: var(--radius-md);
+    }
+
+    .table th,
+    .table td {
+        padding: 0.7rem 0.8rem;
+    }
+
+    .table-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

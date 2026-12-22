@@ -1,0 +1,102 @@
+
+/* ==============================
+   BADGE COMPONENTS
+============================== */
+
+/* BASE BADGE */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+
+    padding: 0.3rem 0.7rem;
+
+    font-family: var(--font-family);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.4;
+
+    border: 1px solid transparent;
+    border-radius: var(--radius-full);
+
+    white-space: nowrap;
+}
+
+/* PRIMARY BADGE */
+.badge-primary {
+    background-color: var(--color-primary-light);
+    color: var(--color-primary);
+}
+
+/* SECONDARY BADGE */
+.badge-secondary {
+    background-color: var(--bg-tertiary);
+    color: var(--text-secondary);
+    border-color: var(--border-color);
+}
+
+/* SUCCESS BADGE */
+.badge-success {
+    background-color: var(--color-success-light);
+    color: var(--color-success);
+}
+
+/* DANGER BADGE */
+.badge-danger {
+    background-color: var(--color-danger-light);
+    color: var(--color-danger);
+}
+
+/* WARNING BADGE */
+.badge-warning {
+    background-color: var(--color-warning-light);
+    color: var(--color-warning);
+}
+
+/* INFO BADGE */
+.badge-info {
+    background-color: var(--color-info-light);
+    color: var(--color-info);
+}
+
+/* OUTLINE BADGE */
+.badge-outline {
+    background-color: transparent;
+    border-color: currentColor;
+}
+
+/* BADGE SIZES */
+.badge-sm {
+    padding: 0.2rem 0.5rem;
+    font-size: 0.65rem;
+}
+
+.badge-lg {
+    padding: 0.4rem 0.9rem;
+    font-size: var(--font-size-sm);
+}
+
+/* BADGE DOT */
+.badge-dot {
+    width: 0.45rem;
+    height: 0.45rem;
+    flex-shrink: 0;
+    border-radius: var(--radius-full);
+    background-color: currentColor;
+}
+
+/* BADGE WITH DOT */
+.badge-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .badge {
+        padding: 0.25rem 0.55rem;
+        font-size: var(--font-size-xs);
+    }
+}

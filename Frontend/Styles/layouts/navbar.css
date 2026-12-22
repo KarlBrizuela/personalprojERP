@@ -1,0 +1,166 @@
+
+/* ==============================
+   NAVBAR LAYOUT
+============================== */
+
+/* MAIN NAVBAR */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+
+    width: 100%;
+    min-height: var(--navbar-height);
+
+    padding: 0 var(--container-padding);
+
+    background-color: var(--bg-primary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* NAVBAR LEFT */
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    min-width: 0;
+}
+
+/* NAVBAR LOGO */
+.navbar-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    color: var(--text-primary);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold);
+
+    white-space: nowrap;
+}
+
+/* NAVBAR CENTER */
+.navbar-center {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+/* NAVBAR RIGHT */
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+/* NAVBAR LINK */
+.navbar-link {
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+
+    transition: color 0.2s ease;
+}
+
+.navbar-link:hover,
+.navbar-link.active {
+    color: var(--color-primary);
+}
+
+/* NAVBAR ACTION BUTTON */
+.navbar-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 2.5rem;
+    height: 2.5rem;
+
+    color: var(--text-secondary);
+    background-color: transparent;
+
+    border: none;
+    border-radius: var(--radius-md);
+
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.navbar-action:hover {
+    background-color: var(--bg-secondary);
+    color: var(--color-primary);
+}
+
+/* NAVBAR USER */
+.navbar-user {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.navbar-user-avatar {
+    width: 2.25rem;
+    height: 2.25rem;
+
+    border-radius: var(--radius-full);
+    object-fit: cover;
+}
+
+.navbar-user-name {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    color: var(--text-primary);
+}
+
+/* NAVBAR TOGGLE */
+.navbar-toggle {
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 2.5rem;
+    height: 2.5rem;
+
+    color: var(--text-primary);
+    background-color: transparent;
+    border: none;
+    border-radius: var(--radius-md);
+
+    cursor: pointer;
+}
+
+.navbar-toggle:hover {
+    background-color: var(--bg-secondary);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+    .navbar-center {
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 0 1rem;
+    }
+
+    .navbar-center {
+        display: none;
+    }
+
+    .navbar-user-name {
+        display: none;
+    }
+
+    .navbar-toggle {
+        display: inline-flex;
+    }
+}
