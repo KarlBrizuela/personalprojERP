@@ -1,0 +1,1017 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cards Component Showcase</title>
+
+    <link rel="stylesheet" href="../../Styles/main.css">
+</head>
+
+<body>
+
+<main class="component-preview">
+
+    <!-- PAGE HEADER -->
+    <header class="component-header">
+        <h1>Cards</h1>
+        <p>Reusable card components and design variations.</p>
+    </header>
+
+
+    <!-- =================================
+         01. BASIC CARDS
+    ================================== -->
+    <section class="component-section" id="basic-cards">
+
+        <h2 class="component-section-title">01. Basic Cards</h2>
+
+        <div class="card-grid">
+
+            <article class="card">
+                <div class="card-body">
+                    <h3 class="card-title">Default Card</h3>
+                    <p>This is a basic card with a border and background.</p>
+                </div>
+            </article>
+
+            <article class="card card-bordered">
+                <div class="card-body">
+                    <h3 class="card-title">Bordered Card</h3>
+                    <p>A simple card with a visible border.</p>
+                </div>
+            </article>
+
+            <article class="card card-shadow">
+                <div class="card-body">
+                    <h3 class="card-title">Shadow Card</h3>
+                    <p>A card with a subtle shadow effect.</p>
+                </div>
+            </article>
+
+            <article class="card card-flat">
+                <div class="card-body">
+                    <h3 class="card-title">Flat Card</h3>
+                    <p>A card without additional shadow styling.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =================================
+         02. COLORED CARDS
+    ================================== -->
+    <section class="component-section" id="colored-cards">
+
+        <h2 class="component-section-title">02. Colored Cards</h2>
+
+        <div class="card-grid">
+
+            <article class="card card-primary">
+                <div class="card-body">
+                    <h3 class="card-title">Primary Card</h3>
+                    <p>Primary color variation.</p>
+                </div>
+            </article>
+
+            <article class="card card-dark">
+                <div class="card-body">
+                    <h3 class="card-title">Dark Card</h3>
+                    <p>Dark background variation.</p>
+                </div>
+            </article>
+
+            <article class="card card-success">
+                <div class="card-body">
+                    <h3 class="card-title">Success Card</h3>
+                    <p>Success information.</p>
+                </div>
+            </article>
+
+            <article class="card card-warning">
+                <div class="card-body">
+                    <h3 class="card-title">Warning Card</h3>
+                    <p>Warning information.</p>
+                </div>
+            </article>
+
+            <article class="card card-danger">
+                <div class="card-body">
+                    <h3 class="card-title">Danger Card</h3>
+                    <p>Danger information.</p>
+                </div>
+            </article>
+
+            <article class="card card-info">
+                <div class="card-body">
+                    <h3 class="card-title">Info Card</h3>
+                    <p>Informational content.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =================================
+         03. GRADIENT CARDS
+    ================================== -->
+    <section class="component-section" id="gradient-cards">
+
+        <h2 class="component-section-title">03. Gradient Cards</h2>
+
+        <div class="card-grid">
+
+            <article class="card card-gradient">
+                <div class="card-body">
+                    <h3 class="card-title">Red Gradient</h3>
+                    <p>Beautiful red gradient background.</p>
+                </div>
+            </article>
+
+            <article class="card card-gradient-blue">
+                <div class="card-body">
+                    <h3 class="card-title">Blue Gradient</h3>
+                    <p>Blue gradient background.</p>
+                </div>
+            </article>
+
+            <article class="card card-gradient-purple">
+                <div class="card-body">
+                    <h3 class="card-title">Purple Gradient</h3>
+                    <p>Purple gradient background.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =================================
+         04. STATISTICS CARDS
+    ================================== -->
+    <section class="component-section" id="statistics-cards">
+
+        <h2 class="component-section-title">04. Statistics Cards</h2>
+
+        <div class="card-grid">
+
+            <article class="card card-shadow">
+                <div class="card-body card-stat">
+                    <span class="card-stat-label">Total Users</span>
+                    <h3 class="card-stat-value">12,450</h3>
+                    <span class="card-stat-description">+12% from last month</span>
+                </div>
+            </article>
+
+            <article class="card card-shadow">
+                <div class="card-body card-stat">
+                    <span class="card-stat-label">Total Revenue</span>
+                    <h3 class="card-stat-value">₱85,200</h3>
+                    <span class="card-stat-description">+8% from last month</span>
+                </div>
+            </article>
+
+            <article class="card card-shadow">
+                <div class="card-body card-stat">
+                    <span class="card-stat-label">Total Orders</span>
+                    <h3 class="card-stat-value">1,250</h3>
+                    <span class="card-stat-description">+15% from last month</span>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="card-grid" style="margin-top: 1.25rem;">
+
+            <article class="card card-stat-modern card-shadow">
+                <div class="card-stat">
+                    <span class="card-stat-label">Total Customers</span>
+                    <h3 class="card-stat-value">2,450</h3>
+                    <span class="card-stat-description">Registered customers</span>
+                </div>
+                <span class="card-stat-icon">
+                    <i data-lucide="users"></i>
+                </span>
+            </article>
+
+            <article class="card card-stat-modern card-shadow">
+                <div class="card-stat">
+                    <span class="card-stat-label">Total Sales</span>
+                    <h3 class="card-stat-value">₱45,000</h3>
+                    <span class="card-stat-description">Monthly sales</span>
+                </div>
+                <span class="card-stat-icon">
+                    <i data-lucide="wallet"></i>
+                </span>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =================================
+         05. ICON CARDS
+    ================================== -->
+    <section class="component-section" id="icon-cards">
+
+        <h2 class="component-section-title">05. Icon Cards</h2>
+
+        <div class="card-grid">
+
+            <article class="card card-feature">
+                <span class="card-feature-icon">
+                    <i data-lucide="shield-check"></i>
+                </span>
+                <h3 class="card-title">Security</h3>
+                <p>Keep your information protected.</p>
+            </article>
+
+            <article class="card card-feature">
+                <span class="card-feature-icon">
+                    <i data-lucide="cloud"></i>
+                </span>
+                <h3 class="card-title">Cloud Storage</h3>
+                <p>Access your files anywhere.</p>
+            </article>
+
+            <article class="card card-feature">
+                <span class="card-feature-icon">
+                    <i data-lucide="zap"></i>
+                </span>
+                <h3 class="card-title">Performance</h3>
+                <p>Fast and reliable operations.</p>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =================================
+         06. PROFILE CARDS
+    ================================== -->
+    <section class="component-section" id="profile-cards">
+
+        <h2 class="component-section-title">06. Profile Cards</h2>
+
+        <div class="card-grid">
+
+            <article class="card card-profile card-shadow">
+                <div class="card-profile-avatar"
+                     style="background: #fee2e2; display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="user" style="color: #dc2626;"></i>
+                </div>
+                <h3 class="card-profile-name">John Doe</h3>
+                <p class="card-profile-role">Administrator</p>
+                <div class="card-footer">
+                    <span class="badge badge-success">Active</span>
+                    <button class="btn btn-sm btn-outline">View Profile</button>
+                </div>
+            </article>
+
+            <article class="card card-profile card-shadow">
+                <div class="card-profile-avatar"
+                     style="background: #dbeafe; display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="user" style="color: #2563eb;"></i>
+                </div>
+                <h3 class="card-profile-name">Jane Smith</h3>
+                <p class="card-profile-role">Manager</p>
+                <div class="card-footer">
+                    <span class="badge badge-success">Active</span>
+                    <button class="btn btn-sm btn-outline">View Profile</button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =================================
+         07. PRODUCT CARDS
+    ================================== -->
+    <section class="component-section" id="product-cards">
+
+        <h2 class="component-section-title">07. Product Cards</h2>
+
+        <div class="card-grid">
+
+            <article class="card card-product card-shadow">
+                <div class="card-image-container"
+                     style="background: #f5f5f5; display: grid; place-items: center; min-height: 10rem;">
+                    <i data-lucide="package" style="width: 3rem; height: 3rem;"></i>
+                </div>
+                <div class="card-product-content">
+                    <h3 class="card-title">Product One</h3>
+                    <p class="card-subtitle">Product description goes here.</p>
+                    <p class="card-product-price">₱1,500.00</p>
+                    <button class="btn btn-primary btn-block">View Product</button>
+                </div>
+            </article>
+
+            <article class="card card-product card-shadow">
+                <div class="card-image-container"
+                     style="background: #f5f5f5; display: grid; place-items: center; min-height: 10rem;">
+                    <i data-lucide="package" style="width: 3rem; height: 3rem;"></i>
+                </div>
+                <div class="card-product-content">
+                    <h3 class="card-title">Product Two</h3>
+                    <p class="card-subtitle">Another product description.</p>
+                    <p class="card-product-price">₱2,500.00</p>
+                    <button class="btn btn-primary btn-block">View Product</button>
+                </div>
+            </article>
+
+            <article class="card card-product card-shadow">
+                <div class="card-image-container"
+                     style="background: #f5f5f5; display: grid; place-items: center; min-height: 10rem;">
+                    <i data-lucide="package" style="width: 3rem; height: 3rem;"></i>
+                </div>
+                <div class="card-product-content">
+                    <h3 class="card-title">Product Three</h3>
+                    <p class="card-subtitle">Sample product description.</p>
+                    <p class="card-product-price">₱3,500.00</p>
+                    <button class="btn btn-primary btn-block">View Product</button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =================================
+         08. IMAGE CARDS
+    ================================== -->
+    <section class="component-section" id="image-cards">
+
+        <h2 class="component-section-title">08. Image Cards</h2>
+
+        <div class="card-grid">
+
+            <article class="card card-image-overlay">
+                <div class="card-image"
+                     style="background: linear-gradient(135deg, #991b1b, #dc2626);">
+                </div>
+                <div class="card-overlay-content">
+                    <h3>Featured Content</h3>
+                    <p>Image overlay card example.</p>
+                </div>
+            </article>
+
+            <article class="card card-image-overlay">
+                <div class="card-image"
+                     style="background: linear-gradient(135deg, #1e3a8a, #3b82f6);">
+                </div>
+                <div class="card-overlay-content">
+                    <h3>Explore More</h3>
+                    <p>Another image overlay example.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =================================
+         09. HORIZONTAL CARDS
+    ================================== -->
+    <section class="component-section" id="horizontal-cards">
+
+        <h2 class="component-section-title">09. Horizontal Cards</h2>
+
+        <article class="card card-horizontal card-shadow">
+            <div style="width: 35%; min-height: 10rem; background: #fee2e2; display: grid; place-items: center;">
+                <i data-lucide="image" style="width: 3rem; height: 3rem; color: #dc2626;"></i>
+            </div>
+
+            <div class="card-body">
+                <h3 class="card-title">Horizontal Card</h3>
+                <p>This card places its visual content beside the text content.</p>
+                <button class="btn btn-primary btn-sm">Learn More</button>
+            </div>
+        </article>
+
+    </section>
+
+
+    <!-- =================================
+         10. FEATURE CARDS
+    ================================== -->
+    <section class="component-section" id="feature-cards">
+
+        <h2 class="component-section-title">10. Feature Cards</h2>
+
+        <div class="card-grid">
+
+            <article class="card card-feature card-shadow">
+                <span class="card-feature-icon">
+                    <i data-lucide="lock"></i>
+                </span>
+                <h3 class="card-title">Secure System</h3>
+                <p>Security features for your application.</p>
+                <button class="btn btn-outline btn-sm">Explore</button>
+            </article>
+
+            <article class="card card-feature card-shadow">
+                <span class="card-feature-icon">
+                    <i data-lucide="monitor"></i>
+                </span>
+                <h3 class="card-title">Responsive Design</h3>
+                <p>Works across different screen sizes.</p>
+                <button class="btn btn-outline btn-sm">Explore</button>
+            </article>
+
+            <article class="card card-feature card-shadow">
+                <span class="card-feature-icon">
+                    <i data-lucide="settings"></i>
+                </span>
+                <h3 class="card-title">Easy Management</h3>
+                <p>Manage your application with ease.</p>
+                <button class="btn btn-outline btn-sm">Explore</button>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =================================
+         11. PRICING CARDS
+    ================================== -->
+    <section class="component-section" id="pricing-cards">
+
+        <h2 class="component-section-title">11. Pricing Cards</h2>
+
+        <div class="card-grid">
+
+            <article class="card card-pricing">
+                <h3 class="card-title">Basic</h3>
+                <p class="card-pricing-price">Free</p>
+                <p class="card-pricing-feature">Basic features</p>
+                <p class="card-pricing-feature">Limited storage</p>
+                <button class="btn btn-outline btn-block">Choose Plan</button>
+            </article>
+
+            <article class="card card-pricing card-primary">
+                <span class="badge badge-light">Popular</span>
+                <h3 class="card-title">Professional</h3>
+                <p class="card-pricing-price">₱499</p>
+                <p class="card-pricing-feature">Advanced features</p>
+                <p class="card-pricing-feature">More storage</p>
+                <button class="btn btn-light btn-block">Choose Plan</button>
+            </article>
+
+            <article class="card card-pricing">
+                <h3 class="card-title">Enterprise</h3>
+                <p class="card-pricing-price">₱999</p>
+                <p class="card-pricing-feature">All features</p>
+                <p class="card-pricing-feature">Priority support</p>
+                <button class="btn btn-primary btn-block">Choose Plan</button>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =================================
+         12. TESTIMONIAL CARDS
+    ================================== -->
+   <!-- =================================
+     12. TESTIMONIAL CARDS
+================================== -->
+<section class="component-section" id="testimonial-cards">
+
+    <h2 class="component-section-title">12. Testimonial Cards</h2>
+
+    <div class="card-grid">
+
+        <!-- TESTIMONIAL 1 -->
+        <article class="card card-testimonial card-testimonial-modern">
+
+            <div class="testimonial-rating">
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+            </div>
+
+            <p class="card-testimonial-quote">
+                "This application is easy to use and has helped improve our workflow."
+            </p>
+
+            <div class="card-testimonial-author">
+
+                <div class="testimonial-avatar">AJ</div>
+
+                <div>
+                    <strong>Alex Johnson</strong>
+                    <p class="card-subtitle">Verified Customer</p>
+                </div>
+
+                <span class="testimonial-verified">
+                    <i data-lucide="badge-check"></i>
+                </span>
+
+            </div>
+
+        </article>
+
+
+        <!-- TESTIMONIAL 2 -->
+        <article class="card card-testimonial card-testimonial-modern">
+
+            <div class="testimonial-rating">
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+            </div>
+
+            <p class="card-testimonial-quote">
+                "A reliable solution with a clean and understandable interface."
+            </p>
+
+            <div class="card-testimonial-author">
+
+                <div class="testimonial-avatar">MS</div>
+
+                <div>
+                    <strong>Maria Santos</strong>
+                    <p class="card-subtitle">Verified Customer</p>
+                </div>
+
+                <span class="testimonial-verified">
+                    <i data-lucide="badge-check"></i>
+                </span>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+    <!-- =================================
+         13. NOTIFICATION CARDS
+    ================================== -->
+    <section class="component-section" id="notification-cards">
+
+        <h2 class="component-section-title">13. Notification Cards</h2>
+
+        <div class="card-grid">
+
+            <article class="card card-notification">
+                <span class="card-notification-icon">
+                    <i data-lucide="bell"></i>
+                </span>
+                <div>
+                    <h3 class="card-title">New Notification</h3>
+                    <p>You have received a new notification.</p>
+                    <small>Just now</small>
+                </div>
+            </article>
+
+            <article class="card card-notification">
+                <span class="card-notification-icon">
+                    <i data-lucide="mail"></i>
+                </span>
+                <div>
+                    <h3 class="card-title">New Message</h3>
+                    <p>You have a new message waiting.</p>
+                    <small>5 minutes ago</small>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =================================
+         14. ACTION CARDS
+    ================================== -->
+    <section class="component-section" id="action-cards">
+
+        <h2 class="component-section-title">14. Action Cards</h2>
+
+        <div class="card-grid">
+
+            <article class="card card-action card-clickable">
+                <span class="card-action-icon">
+                    <i data-lucide="user-plus"></i>
+                </span>
+                <div>
+                    <h3 class="card-title">Add User</h3>
+                    <p>Create a new user account.</p>
+                </div>
+            </article>
+
+            <article class="card card-action card-clickable">
+                <span class="card-action-icon">
+                    <i data-lucide="file-plus"></i>
+                </span>
+                <div>
+                    <h3 class="card-title">Create Report</h3>
+                    <p>Generate a new report.</p>
+                </div>
+            </article>
+
+            <article class="card card-action card-clickable">
+                <span class="card-action-icon">
+                    <i data-lucide="settings"></i>
+                </span>
+                <div>
+                    <h3 class="card-title">Settings</h3>
+                    <p>Manage application settings.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =================================
+         15. DASHBOARD CARDS
+    ================================== -->
+    <section class="component-section" id="dashboard-cards">
+
+        <h2 class="component-section-title">15. Dashboard Cards</h2>
+
+        <div class="card-grid">
+
+            <article class="card card-dashboard card-shadow">
+                <div class="card-dashboard-header">
+                    <h3 class="card-title">Recent Activity</h3>
+                    <i data-lucide="activity"></i>
+                </div>
+                <h2>248</h2>
+                <p>Activities recorded this week.</p>
+                <span class="badge badge-success">+12% Growth</span>
+            </article>
+
+            <article class="card card-dashboard card-shadow">
+                <div class="card-dashboard-header">
+                    <h3 class="card-title">Pending Tasks</h3>
+                    <i data-lucide="clipboard-list"></i>
+                </div>
+                <h2>18</h2>
+                <p>Tasks waiting for completion.</p>
+                <span class="badge badge-warning">Needs Attention</span>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =================================
+         16. EXPANDABLE CARDS
+    ================================== -->
+    <section class="component-section" id="expandable-cards">
+
+        <h2 class="component-section-title">16. Expandable Cards</h2>
+
+        <article class="card card-expandable">
+            <div class="card-header">
+                <h3 class="card-title">Expandable Card</h3>
+                <span class="badge badge-primary">Details</span>
+            </div>
+
+            <div class="card-body">
+                <p>This is the main content of the card.</p>
+            </div>
+
+            <div class="card-expandable-content">
+                <p>Additional content displayed inside the expandable area.</p>
+            </div>
+        </article>
+
+    </section>
+
+
+    <!-- =================================
+         17. INTERACTIVE CARDS
+    ================================== -->
+    <section class="component-section" id="interactive-cards">
+
+        <h2 class="component-section-title">17. Interactive Cards</h2>
+
+        <div class="card-grid">
+
+            <article class="card card-interactive" tabindex="0">
+                <div class="card-body">
+                    <i data-lucide="mouse-pointer"></i>
+                    <h3 class="card-title">Hover Interaction</h3>
+                    <p>Move your mouse over this card.</p>
+                </div>
+            </article>
+
+            <article class="card card-interactive" tabindex="0">
+                <div class="card-body">
+                    <i data-lucide="layers"></i>
+                    <h3 class="card-title">Clickable Design</h3>
+                    <p>Example of an interactive card surface.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =================================
+         18. LIST CARDS
+    ================================== -->
+    <section class="component-section" id="list-cards">
+
+        <h2 class="component-section-title">18. List Cards</h2>
+
+        <article class="card card-list">
+
+            <div class="card-header">
+                <h3 class="card-title">Recent Users</h3>
+                <span class="badge badge-primary">3 Users</span>
+            </div>
+
+            <div class="card-list-item">
+                <span>John Doe</span>
+                <span class="badge badge-success">Active</span>
+            </div>
+
+            <div class="card-list-item">
+                <span>Jane Smith</span>
+                <span class="badge badge-success">Active</span>
+            </div>
+
+            <div class="card-list-item">
+                <span>Alex Johnson</span>
+                <span class="badge badge-warning">Pending</span>
+            </div>
+
+        </article>
+    </section>
+
+
+    <!-- =================================
+         19. STATUS CARDS
+    ================================== -->
+    <section class="component-section" id="status-cards">
+
+        <h2 class="component-section-title">19. Status Cards</h2>
+
+        <div class="card-grid">
+
+            <article class="card card-status card-status-pending">
+                <h3 class="card-title">Pending</h3>
+                <p>Waiting for approval.</p>
+                <span class="badge badge-warning">Pending</span>
+            </article>
+
+            <article class="card card-status card-status-approved">
+                <h3 class="card-title">Approved</h3>
+                <p>Successfully approved.</p>
+                <span class="badge badge-success">Approved</span>
+            </article>
+
+            <article class="card card-status card-status-rejected">
+                <h3 class="card-title">Rejected</h3>
+                <p>Request was rejected.</p>
+                <span class="badge badge-danger">Rejected</span>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =================================
+         20. COMPACT CARDS
+    ================================== -->
+    <section class="component-section" id="compact-cards">
+
+        <h2 class="component-section-title">20. Compact Cards</h2>
+
+        <div class="card-grid">
+
+            <article class="card card-compact">
+                <h3 class="card-title">Compact Card</h3>
+                <p>Small padding and simple content.</p>
+            </article>
+
+            <article class="card card-compact">
+                <h3 class="card-title">Quick Information</h3>
+                <p>A compact information container.</p>
+            </article>
+
+            <article class="card card-transparent">
+                <h3 class="card-title">Transparent Card</h3>
+                <p>A card without background or border.</p>
+            </article>
+
+        </div>
+    </section>
+
+
+<!-- 21. GLASS CARDS -->
+
+
+<section class="component-section" id="glass-cards">
+
+    <h2 class="component-section-title">21. Glass Cards</h2>
+
+    <div class="card-grid">
+
+        <article class="card card-glass">
+            <i data-lucide="layers"></i>
+
+            <h3 class="card-title">Frosted Surface</h3>
+
+            <p>
+                A subtle translucent surface with natural background
+                blur and minimal styling.
+            </p>
+        </article>
+
+        <article class="card card-glass">
+            <i data-lucide="layout-dashboard"></i>
+
+            <h3 class="card-title">Minimal Glass</h3>
+
+            <p>
+                Clean glass treatment with soft borders and
+                understated shadows.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- 22. GRADIENT BORDER -->
+<section class="component-section" id="gradient-border-cards">
+    <h2 class="component-section-title">22. Gradient Border Cards</h2>
+
+    <div class="card-grid">
+        <article class="card card-gradient-border">
+            <div class="card-body">
+                <h3 class="card-title">Premium Border</h3>
+                <p>Gradient border with a clean white background.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+
+<!-- 23. PROGRESS CARDS -->
+<section class="component-section" id="progress-cards">
+    <h2 class="component-section-title">23. Progress Cards</h2>
+
+    <div class="card-grid">
+        <article class="card card-progress">
+            <div class="card-progress-header">
+                <h3 class="card-title">Project Completion</h3>
+                <strong>75%</strong>
+            </div>
+
+            <div class="card-progress-track">
+                <div class="card-progress-value" style="width: 75%;"></div>
+            </div>
+
+            <p class="card-subtitle">15 of 20 tasks completed</p>
+        </article>
+    </div>
+</section>
+
+
+<!-- 24. PREMIUM PRODUCT -->
+<section class="component-section" id="premium-product-cards">
+    <h2 class="component-section-title">24. Premium Product Cards</h2>
+
+    <div class="card-grid">
+        <article class="card card-product card-product-premium">
+            <div class="card-image-container"
+                 style="background: #f5f5f5; display: grid; place-items: center; min-height: 12rem;">
+                <i data-lucide="package" style="width: 4rem; height: 4rem;"></i>
+            </div>
+
+            <div class="card-product-content">
+                <span class="badge badge-success">Best Seller</span>
+                <h3 class="card-title">Premium Product</h3>
+                <p class="card-subtitle">High-quality product description.</p>
+                <p class="card-product-price">₱2,999.00</p>
+                <button class="btn btn-primary btn-block">View Details</button>
+            </div>
+        </article>
+    </div>
+</section>
+
+
+<!-- 25. TEAM CARDS -->
+<section class="component-section" id="team-cards">
+    <h2 class="component-section-title">25. Team Cards</h2>
+
+    <div class="card-grid">
+        <article class="card card-team card-shadow">
+            <div class="card-team-avatar">JD</div>
+            <h3 class="card-title">John Doe</h3>
+            <p class="card-subtitle">Frontend Developer</p>
+            <span class="badge badge-success">Available</span>
+
+            <div class="card-team-socials">
+                <i data-lucide="mail"></i>
+                <i data-lucide="github"></i>
+                <i data-lucide="linkedin"></i>
+            </div>
+        </article>
+    </div>
+</section>
+
+
+<!-- 26. TASK CARDS -->
+<section class="component-section" id="task-cards">
+    <h2 class="component-section-title">26. Task Cards</h2>
+
+    <div class="card-grid">
+        <article class="card card-task">
+            <div class="card-task-header">
+                <span class="badge badge-danger">High Priority</span>
+                <i data-lucide="more-horizontal"></i>
+            </div>
+
+            <h3 class="card-title">Complete Dashboard UI</h3>
+            <p>Finish the reusable dashboard components.</p>
+
+            <div class="card-task-footer">
+                <span class="card-subtitle">Due: Dec 30, 2026</span>
+                <span class="badge badge-warning">In Progress</span>
+            </div>
+        </article>
+    </div>
+</section>
+
+
+<!-- 27. METRIC CARDS -->
+<section class="component-section" id="metric-cards">
+    <h2 class="component-section-title">27. Metric Cards</h2>
+
+    <div class="card-grid">
+        <article class="card card-metric card-shadow">
+            <div class="card-metric-icon">
+                <i data-lucide="trending-up"></i>
+            </div>
+
+            <p class="card-stat-label">Monthly Growth</p>
+            <h3 class="card-metric-value">24.8%</h3>
+            <span class="badge badge-success">+5.2% this month</span>
+        </article>
+    </div>
+</section>
+
+
+<!-- 28. ORDER CARDS -->
+<section class="component-section" id="order-cards">
+    <h2 class="component-section-title">28. Order Cards</h2>
+
+    <div class="card-grid">
+        <article class="card card-order">
+            <div class="card-order-header">
+                <strong>Order #ORD-001</strong>
+                <span class="badge badge-warning">Processing</span>
+            </div>
+
+            <div>
+                <p class="card-stat-label">Customer</p>
+                <h3 class="card-title">John Doe</h3>
+            </div>
+
+            <div>
+                <p class="card-stat-label">Total Amount</p>
+                <h3 class="card-product-price">₱5,500.00</h3>
+            </div>
+
+            <div class="card-order-footer">
+                <span class="card-subtitle">Dec 23, 2026</span>
+                <button class="btn btn-outline btn-sm">View Order</button>
+            </div>
+        </article>
+    </div>
+</section>
+
+
+</main>
+
+
+<!-- LUCIDE ICONS -->
+<script src="../../node_modules/lucide/dist/umd/lucide.min.js"></script>
+
+<script>
+    lucide.createIcons();
+</script>
+
+</body>
+</html>

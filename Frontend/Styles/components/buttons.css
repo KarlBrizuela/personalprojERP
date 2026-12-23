@@ -147,3 +147,310 @@
         width: 100%;
     }
 }
+
+
+/* ==============================
+   ADDITIONAL BUTTON VARIANTS
+============================== */
+
+/* WARNING BUTTON */
+.btn-warning {
+    color: #78350f;
+    background-color: #fbbf24;
+    border: 1px solid #fbbf24;
+}
+
+.btn-warning:hover {
+    background-color: #f59e0b;
+}
+
+/* INFO BUTTON */
+.btn-info {
+    color: #ffffff;
+    background-color: #0284c7;
+    border: 1px solid #0284c7;
+}
+
+.btn-info:hover {
+    background-color: #0369a1;
+}
+
+/* GHOST BUTTON */
+.btn-ghost {
+    color: var(--text-primary);
+    background-color: transparent;
+    border: 1px solid transparent;
+}
+
+.btn-ghost:hover {
+    background-color: var(--bg-secondary);
+}
+
+/* LIGHT BUTTON */
+.btn-light {
+    color: var(--text-primary);
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+}
+
+.btn-light:hover {
+    background-color: var(--bg-tertiary);
+}
+
+/* DARK BUTTON */
+.btn-dark {
+    color: #ffffff;
+    background-color: #171717;
+    border: 1px solid #171717;
+}
+
+.btn-dark:hover {
+    background-color: #404040;
+}
+
+/* LINK BUTTON */
+.btn-link {
+    color: var(--color-primary);
+    background-color: transparent;
+    border: none;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.btn-link:hover {
+    text-decoration: underline;
+}
+
+/* PILL BUTTON */
+.btn-pill {
+    border-radius: var(--radius-full);
+}
+
+/* ROUNDED BUTTON */
+.btn-rounded {
+    border-radius: 1rem;
+}
+
+/* OUTLINE VARIATIONS */
+.btn-outline-primary {
+    color: var(--color-primary);
+    background-color: transparent;
+    border: 1px solid var(--color-primary);
+}
+
+.btn-outline-primary:hover {
+    color: #ffffff;
+    background-color: var(--color-primary);
+}
+
+.btn-outline-dark {
+    color: var(--text-primary);
+    background-color: transparent;
+    border: 1px solid var(--text-primary);
+}
+
+.btn-outline-dark:hover {
+    color: #ffffff;
+    background-color: var(--text-primary);
+}
+
+/* BUTTON GROUP */
+.btn-group {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+/* BUTTON WITH ICON */
+.btn-with-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+/* FLOATING ACTION BUTTON */
+.btn-fab {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 3.5rem;
+    height: 3.5rem;
+
+    color: #ffffff;
+    background-color: var(--color-primary);
+
+    border: none;
+    border-radius: var(--radius-full);
+
+    box-shadow: var(--shadow-md);
+    cursor: pointer;
+}
+
+.btn-fab:hover {
+    background-color: var(--color-primary-hover);
+}
+
+
+/* =================================
+   BUTTON SHOWCASE ADDITIONAL STYLES
+================================= */
+
+/* SOFT BUTTONS */
+.btn-soft-primary {
+    color: var(--color-primary);
+    background-color: var(--color-primary-light);
+}
+
+.btn-soft-success {
+    color: #15803d;
+    background-color: #dcfce7;
+}
+
+.btn-soft-danger {
+    color: #b91c1c;
+    background-color: #fee2e2;
+}
+
+.btn-soft-warning {
+    color: #92400e;
+    background-color: #fef3c7;
+}
+
+.btn-soft-info {
+    color: #0369a1;
+    background-color: #e0f2fe;
+}
+
+/* GRADIENT BUTTONS */
+.btn-gradient-primary {
+    color: #fff;
+    background: linear-gradient(135deg, #dc2626, #991b1b);
+}
+
+.btn-gradient-purple {
+    color: #fff;
+    background: linear-gradient(135deg, #a855f7, #6d28d9);
+}
+
+.btn-gradient-blue {
+    color: #fff;
+    background: linear-gradient(135deg, #38bdf8, #1d4ed8);
+}
+
+.btn-gradient-green {
+    color: #fff;
+    background: linear-gradient(135deg, #4ade80, #15803d);
+}
+
+.btn-gradient-orange {
+    color: #fff;
+    background: linear-gradient(135deg, #fb923c, #ea580c);
+}
+
+.btn-gradient-pink {
+    color: #fff;
+    background: linear-gradient(135deg, #f472b6, #be185d);
+}
+
+.btn-gradient-dark {
+    color: #fff;
+    background: linear-gradient(135deg, #525252, #171717);
+}
+
+/* ANIMATION BUTTONS */
+.btn-hover-scale {
+    transition: transform 0.2s ease;
+}
+
+.btn-hover-scale:hover {
+    transform: scale(1.05);
+}
+
+.btn-hover-lift {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-hover-lift:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-hover-glow {
+    transition: box-shadow 0.2s ease;
+}
+
+.btn-hover-glow:hover {
+    box-shadow: 0 0 18px rgb(220 38 38 / 35%);
+}
+
+.btn-animation-border {
+    color: var(--color-primary);
+    background: transparent;
+    border: 1px solid var(--color-primary);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-animation-border:hover {
+    color: #fff;
+    background-color: var(--color-primary);
+}
+
+/* EXTRA SIZES */
+.btn-xs {
+    padding: 0.25rem 0.5rem;
+    font-size: var(--font-size-xs);
+}
+
+.btn-xl {
+    padding: 1rem 1.75rem;
+    font-size: var(--font-size-lg);
+}
+
+/* BLOCK BUTTON SHOWCASE */
+.component-demo-block {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+/* SHOWCASE GROUPS */
+.component-section {
+    width: 100%;
+}
+
+.component-header {
+    margin-bottom: 2rem;
+}
+
+.component-group {
+    margin-bottom: 2rem;
+}
+
+.component-group h3 {
+    margin-bottom: 1rem;
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+}
+
+.component-demo {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+
+    padding: 1.5rem;
+
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+}
+
+@media (max-width: 600px) {
+    .component-demo {
+        padding: 1rem;
+    }
+}
+
